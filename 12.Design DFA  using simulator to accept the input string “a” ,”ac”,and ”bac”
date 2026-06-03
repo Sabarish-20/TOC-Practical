@@ -1,0 +1,26 @@
+Automaton Simulator, v1.0
+dfa {
+	alphabet {abcd*}
+	state {
+		coord {692 212}
+	}
+	state {
+		coord {866 207}
+	}
+	state {
+		initial {yes}
+		coord {466 220}
+	}
+	edge 0 1 {
+		transits {c}
+		offset {0.5235987755982988}
+	}
+	edge 2 0 {
+		transits {a}
+		offset {0.5235987755982988}
+	}
+	edge 2 2 {
+		transits {b}
+		offset {2.356194490192345}
+	}
+}
